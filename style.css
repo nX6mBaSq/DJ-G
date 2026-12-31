@@ -24,6 +24,9 @@ h3 span{color:#c4d1dd;font-size:.94em}
 p{font-size:1rem;line-height:1.85;color:#dce3ea;margin:14px 0 0}
 .placeholder{display:grid;place-items:center;color:#c9d8ea;font-size:14px}
 .reel{width:min(100%,280px);aspect-ratio:4/5;background:#182b43}
+.reel-link{display:grid;place-content:center;justify-items:center;gap:14px;padding:16px;text-align:center;text-decoration:none;font-size:14px}
+.reel-play{display:grid;place-items:center;width:46px;height:46px;border:1px solid currentColor;border-radius:50%;color:var(--green)}
+.reel-link:hover{text-decoration:underline;text-underline-offset:4px}
 .festival{padding-block:44px}
 .language{display:flex;align-items:center;gap:7px;padding:0 10px}
 .language a,.language [aria-current]{display:grid;min-width:32px;min-height:44px;place-items:center}
@@ -43,6 +46,8 @@ small{display:block;margin-top:7px}
 .contact{border:0;padding-bottom:56px}
 .dm{display:block;margin-top:22px;text-align:center;background:var(--green);color:#041b12;font-weight:bold;text-decoration:none;padding:16px}
 .handle{display:inline-block;margin-top:15px}
+.site-footer{padding:18px 0 28px;border-top:1px solid var(--line);text-align:center}
+.site-footer small{margin:0}
 .dm:hover{background:#a0ffd1}
 @media(min-width:920px){main{display:grid;grid-template-columns:46% 54%;align-items:start;max-width:1680px;margin:auto}
 .hero{position:sticky;top:0;height:100svh}
