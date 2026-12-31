@@ -22,6 +22,11 @@ p{font-size:1rem;line-height:1.85;color:#dce3ea;margin:14px 0 0}
 .placeholder{display:grid;place-items:center;color:#c9d8ea;font-size:14px}
 .reel{width:min(100%,280px);aspect-ratio:4/5;background:#182b43}
 .festival{padding-block:44px}
+.language{display:flex;align-items:center;gap:7px;padding:0 10px}
+.language a,.language [aria-current]{display:grid;min-width:32px;min-height:44px;place-items:center}
+.language a{text-decoration:underline;text-underline-offset:3px}
+.language [aria-current]{color:var(--green)}
+.festival-banner{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;aspect-ratio:234/60;min-height:88px;max-width:468px;margin-top:20px;padding:14px 18px;background:#154336}
 ul{list-style:none;margin:0;padding:0}
 li{display:flex;gap:18px;align-items:center;padding:13px 0}
 li+li{border-top:1px solid var(--line)}
